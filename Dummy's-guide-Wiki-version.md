@@ -58,8 +58,8 @@ Once you are done, click on Copy Webhook URL
 #SO....We are almost there!
 Add the webhook URL into your GitHub repository settings
 
-*insert image
 
+<img width="678" alt="image" src="https://user-images.githubusercontent.com/84888095/123974373-24a2eb00-d9ef-11eb-901c-8e07b30a048e.png">
 
 Insert the Webhook URL you've copied from Discord into the Github repository's
 Payload URL
@@ -67,7 +67,9 @@ Payload URL
 Do take note to add in /github as per the image below. 
 Leave SSL verification as default setting and select on 'Just the push event' option
 
-*insert image
+<img width="680" alt="image" src="https://user-images.githubusercontent.com/84888095/123974294-1a80ec80-d9ef-11eb-9fe4-a94ea59180a9.png">
+
+
 
 Finally click on Add web hook and start 🙏🏻
 
