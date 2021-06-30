@@ -75,4 +75,6 @@ Finally click on Add web hook and start 🙏🏻
 
 PS: It really should work! If it doesn't, you haven't paid attention to the instructions!!!
 
-I would like to credit the work to a very helpful 
+I would like to credit the work John Grosh, he was instrumental in my success in creating the web hook link with Github. 
+
+https://github.com/jagrosh
