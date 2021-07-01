@@ -1,17 +1,17 @@
 # Welcome to the dummyHM wiki Guide to Discord Webhook!
 
 
-##To whoever that reads this! I promise to make this as instructive as possible and if I can do it, so can you!
+## To whoever that reads this! I promise to make this as instructive as possible and if I can do it, so can you!
 Discord's built in Webhooks function as an easy way to get automated messages and data updates sent to a text channel in your server. 
 To put it in simpler terms, you get a message via Discord whenever an update is performed in your repository. 
 
-##So what is a webhook? 😅
+## So what is a Webhook? 😅
 If you're asking this question. You're a better student than I am. Simply put, a webhook is a Push API. 
 It is a way for an app to provide other applications with real time information. But seriously, I won't bore you 
 with more text. If you're a way better student than I am, please read up the following: [Webhook Anyone?](https://sendgrid.com/blog/whats-webhook/)
 
 
-##So what is Discord? 🥲
+## So what is Discord? 🥲
 Ok, if you're asking this...you're probably as old if not older than I. That don't matter...I've no idea what's 
 UiPath before June of 2021 too. So yes... Discord is a VoIP, instant messaging and digital distribution platform 
 designed for everyday people. Users communicate with voice calls, video calls, text messaging, media and files in private chats 
@@ -19,7 +19,7 @@ or as part of communities called "servers".  Usually for gamers and for technoph
 Facebook. So I won't really blame you if you didn't hear of them!
 
 
-##So how do we get there? 🤔
+## So how do we get there? 🤔
 In order to first get this started, you'll have to install [Discord](https://discord.com) on your laptop. 
 
 ![image](https://user-images.githubusercontent.com/84888095/123969514-e0ade700-d9ea-11eb-8244-b5c920586b43.png)
@@ -28,7 +28,7 @@ In order to first get this started, you'll have to install [Discord](https://dis
 Once you've launched Discord, play around with the interface! I mean seriously!!! You don't expect to be spoon
 fed every step of the way do you?
 
-##So...I know you know that I saw you rolling your eyes when you read the above statement. 🙄
+## So...I know you know that I saw you rolling your eyes when you read the above statement. 🙄
 Ok so you need to be spoon fed every step of the way. 
 
 Click on the big PLUS + sign you see on the left hand panel.
@@ -53,7 +53,7 @@ Once you are done, click on Copy Webhook URL
 
 ![image](https://user-images.githubusercontent.com/84888095/123969604-f4f1e400-d9ea-11eb-9dc4-d35e968efefe.png)
 
-##SO....We are almost there!
+## SO....We are almost there!
 Add the webhook URL into your GitHub repository settings
 
 
@@ -79,7 +79,7 @@ For each update you perform into your repository, you should receive a notificat
 
 
 
-###PS: It really should work! If it doesn't, you haven't paid attention to the instructions!!!
+### PS: It really should work! If it doesn't, you haven't paid attention to the instructions!!!
 
 I would like to credit the work [John Grosh](https://github.com/jagrosh), he was instrumental in my success in creating the web hook link with Github. 
 
