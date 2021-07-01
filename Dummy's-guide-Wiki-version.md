@@ -8,9 +8,8 @@ To put it in simpler terms, you get a message via Discord whenever an update is 
 ##So what is a webhook? 😅
 If you're asking this question. You're a better student than I am. Simply put, a webhook is a Push API. 
 It is a way for an app to provide other applications with real time information. But seriously, I won't bore you 
-with more text. If you're a way better student than I am, please read up the following
+with more text. If you're a way better student than I am, please read up the following: [Webhook Anyone?](https://sendgrid.com/blog/whats-webhook/)
 
-https://sendgrid.com/blog/whats-webhook/
 
 ##So what is Discord? 🥲
 Ok, if you're asking this...you're probably as old if not older than I. That don't matter...I've no idea what's 
