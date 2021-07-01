@@ -2,7 +2,8 @@ Welcome to the dummyHM wiki!
 
 
 #To whoever that reads this! I promise to make this as instructive as possible and if I can do it, so can you!
-Discord's built in Webhooks function as an easy way to get automated messages and data updates sent to a text channel in your server.
+Discord's built in Webhooks function as an easy way to get automated messages and data updates sent to a text channel in your server. 
+To put it in simpler terms, you get a message via Discord whenever an update is performed in your repository. 
 
 #So what is a webhook? 😅
 If you're asking this question. You're a better student than I am. Simply put, a webhook is a Push API. 
@@ -69,9 +70,17 @@ Leave SSL verification as default setting and select on 'Just the push event' op
 
 <img width="680" alt="image" src="https://user-images.githubusercontent.com/84888095/123974294-1a80ec80-d9ef-11eb-9fe4-a94ea59180a9.png">
 
-
-
 Finally click on Add web hook and start 🙏🏻
+
+
+For each update you perform into your repository, you should receive a notification via Discord in the server channel chat which you've linked with your repository
+
+<img width="387" alt="image" src="https://user-images.githubusercontent.com/84888095/124047955-de2daa80-da47-11eb-81df-b0be9c3a6af7.png">
+
+
+
+
+
 
 PS: It really should work! If it doesn't, you haven't paid attention to the instructions!!!
 
